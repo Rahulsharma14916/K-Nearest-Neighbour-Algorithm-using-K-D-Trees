@@ -1,4 +1,4 @@
-#include <stdlib.h>
+#include <stdlib.h> //printf,scanf etc
 #include <stdio.h>
 #include <math.h>
 #include <malloc.h>
